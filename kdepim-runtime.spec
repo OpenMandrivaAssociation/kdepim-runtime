@@ -3,7 +3,7 @@
 %define gitbranchd %(echo %{gitbranch} |sed -e "s,/,-,g")
 Summary:	K Desktop Environment Information Management runtime stuff
 Name:		kdepim-runtime
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 # cmake configs still contain a dead KPim6Mime fallback
 %global __requires_exclude cmake\\(KPim6Mime\\)|cmake\\(kpim6mime\\)
@@ -47,7 +47,6 @@ BuildRequires:	cmake(KPim6IdentityManagementCore)
 BuildRequires:	cmake(KPim6AkonadiContactCore)
 BuildRequires:	cmake(KF6Contacts)
 BuildRequires:	cmake(KF6CalendarCore)
-BuildRequires:	cmake(KPim6CalendarUtils)
 BuildRequires:	cmake(KPim6PimCommon)
 BuildRequires:	cmake(KPim6IMAP)
 BuildRequires:	cmake(KF6KCMUtils)
